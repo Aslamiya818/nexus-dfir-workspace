@@ -1,0 +1,38 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Evidence files — never commit actual forensic data
+*.pcap
+*.pcapng
+*.raw
+*.img
+*.dd
+*.e01
+*.aff
+*.dmp
+*.mem
+*.vmem
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# node_modules (if ever using a local dev server)
+node_modules/
